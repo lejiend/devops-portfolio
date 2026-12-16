@@ -1,0 +1,48 @@
+{
+  "profile": {
+    "name": "lejiend",
+    "title": "Aspiring DevOps Engineer",
+    "summary": "Building practical DevOps skills through Linux, cloud infrastructure, and application deployment."
+  },
+  "skills": [
+    "Git",
+    "GitHub",
+    "Node.js",
+    "npm",
+    "GitHub Copilot",
+    "Linux",
+    "SSH",
+    "AWS EC2",
+    "Nginx",
+    "Security Groups",
+    "SCP Deploy",
+    "Process Management"
+  ],
+  "projects": [
+    {
+      "id": "aws-ec2-portfolio-deployment",
+      "name": "AWS EC2 Portfolio Deployment",
+      "description": "Provisioned an Ubuntu EC2 server and deployed a Node.js portfolio app manually using SCP.",
+      "technologies": [
+        "AWS EC2",
+        "Ubuntu",
+        "Node.js",
+        "SSH",
+        "SCP",
+        "Nginx"
+      ],
+      "highlights": [
+        "Configured SSH key authentication for EC2 and GitHub.",
+        "Installed and tested Nginx on Ubuntu.",
+        "Configured EC2 security group ports 80 and 3000 for browser access.",
+        "Used a Git feature-branch and pull request workflow, and ran the app in the background with nohup."
+      ]
+    }
+  ],
+  "resumeBullets": [
+    "Provisioned an Ubuntu EC2 server on AWS and deployed a Node.js portfolio app manually using SCP.",
+    "Configured secure SSH key authentication for AWS EC2 and GitHub, and installed and tested Nginx on Ubuntu.",
+    "Troubleshot browser access by opening EC2 Security Group ports 80 and 3000.",
+    "Applied a Git feature-branch and pull request workflow and ran the app in the background with nohup."
+  ]
+}

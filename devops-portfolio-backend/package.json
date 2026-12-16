@@ -1,0 +1,14 @@
+{
+  "name": "devops-portfolio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JSON-backed API for Lejiend's DevOps portfolio",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
