@@ -113,6 +113,7 @@
           <div class="stats">
             <div class="stat"><strong id="skill-count">—</strong><span>Skills</span></div>
             <div class="stat"><strong id="project-count">—</strong><span>Projects</span></div>
+            <div class="stat"><strong id="profile-age">—</strong><span>Age</span></div>
           </div>
         </section>
 
@@ -159,6 +160,7 @@
           document.querySelector("#title").textContent = portfolio.profile.title;
           document.querySelector("#skill-count").textContent = portfolio.skills.length;
           document.querySelector("#project-count").textContent = portfolio.projects.length;
+          document.querySelector("#profile-age").textContent = portfolio.profile.age;
           preview.textContent = JSON.stringify(portfolio, null, 2);
 
           statusBadge.classList.add("online");

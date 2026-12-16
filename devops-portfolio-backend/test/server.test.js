@@ -25,6 +25,7 @@ test("serves the portfolio and its individual data collections", async () => {
 
   const portfolio = await portfolioResponse.json();
   assert.equal(portfolio.profile.name, "lejiend");
+  assert.equal(portfolio.profile.age, 31);
   assert.ok(portfolio.skills.includes("AWS EC2"));
 
   const projectsResponse = await fetch(`${baseUrl}/api/projects`);
